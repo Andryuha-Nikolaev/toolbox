@@ -5,4 +5,6 @@ description = "Local toolbox: Python side, run through uv"
 requires-python = ">=3.14"
 dependencies = [
     "fonttools[woff]>=4.67.0",
+    "pillow>=13.0.0",
+    "rasterio>=1.5.2",
 ]

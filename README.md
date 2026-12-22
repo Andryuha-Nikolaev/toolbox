@@ -40,6 +40,8 @@ Python нет: `uv sync` сам скачивает версию из `.python-ve
 | `ag-psd`                | чтение PSD: слои, тексты, пиксели |
 | `subset-font`           | шрифты: сабсет и ttf/otf → woff2 |
 | `fonttools` (Python)    | шрифты: правка глифов и таблиц   |
+| `rasterio` (Python)     | GeoTIFF и растры высот, GDAL внутри колеса |
+| `pillow` (Python)       | картинки из Python: 16-bit PNG, разметка превью |
 | `playwright`            | вёрстка в WebKit («как в Safari») и эмуляция мобилок |
 | `ffmpeg-static`         | ffmpeg: кадры → видео, листы кадров |
 
